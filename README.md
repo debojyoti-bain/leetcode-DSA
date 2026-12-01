@@ -57,6 +57,7 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/debojyoti-bain/leetcode-DSA/tree/master/0050-powx-n) |
 | [3360-stone-removal-game](https://github.com/debojyoti-bain/leetcode-DSA/tree/master/3360-stone-removal-game) |
 ## Simulation
 |  |
@@ -70,4 +71,8 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/debojyoti-bain/leetcode-DSA/tree/master/0033-search-in-rotated-sorted-array) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/debojyoti-bain/leetcode-DSA/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
